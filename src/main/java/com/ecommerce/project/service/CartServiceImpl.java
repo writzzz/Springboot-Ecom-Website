@@ -101,4 +101,9 @@ public class CartServiceImpl implements CartService{
         Cart newCart = cartRepository.save(cart);
         return newCart;
     }
+
+    @Override
+    public List<CartDTO> getAllCarts() {
+        return List.of();
+    }
 }
