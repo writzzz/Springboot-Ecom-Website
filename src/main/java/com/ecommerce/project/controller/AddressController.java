@@ -57,7 +57,6 @@ public class AddressController {
 
     @DeleteMapping("/addresses/{addressId}")
     private ResponseEntity<String> deleteAddress(@PathVariable Long addressId){
-        System.out.println("DELETE CONTROLLER HIT");
         String status = addressService.deleteAddress(addressId);
         return new ResponseEntity<String>(status, HttpStatus.OK);
     }

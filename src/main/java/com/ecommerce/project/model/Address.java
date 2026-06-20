@@ -20,7 +20,7 @@ public class Address {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "address_id")
-    private Integer addressId;
+    private Long addressId;
 
     @NotBlank
     @Size(min=5, message="Street name must be atleast 5 characters")
@@ -51,7 +51,7 @@ public class Address {
     @JoinColumn(name = "user_id")
     private User user;
 
-    public Address(Integer addressId, String street, String buildingName, String city, String state, String country, String pincode) {
+    public Address(Long addressId, String street, String buildingName, String city, String state, String country, String pincode) {
         this.addressId = addressId;
         this.street = street;
         this.buildingName = buildingName;
